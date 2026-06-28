@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there! 👋
 
-<!--
-**mandavaravi/mandavaravi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Ravindra Mandava**, a Senior Software Engineer with 6+ years of experience in distributed enterprise systems, cloud-native architecture, and full-stack development.
 
-Here are some ideas to get you started:
+**Ex-UPS, Ex-Citi Bank, Ex-Toyota.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### 🛠 Technical Pillars
+- **Backend:** Java, Spring Boot, Microservices, REST APIs, Apache Kafka, IBM MQ
+- **Cloud & DevOps:** AWS, Kubernetes, OpenShift, Docker, CI/CD (Jenkins), GitOps (ArgoCD)
+- **Frontend:** Angular, React.js, NgRx
+
+---
+### 📌 Pinned Projects
+*Check out my most recent work:*
+- [jobfit-check-engine](https://github.com/mandavaravi/jobfit-check-engine) - Intelligent job-fit analysis engine.
+- [my-brain-web](https://github.com/mandavaravi/my-brain-web) - Full-stack personal knowledge management system.
+
+---
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/ravindra-mandava/)
