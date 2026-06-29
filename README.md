@@ -1,8 +1,8 @@
 ### Hi there! 👋
 
-I'm **Ravindra Mandava**, a Senior Software Engineer with 6+ years of experience in distributed enterprise systems, cloud-native architecture, and full-stack development.
+I'm **Ravindra Mandava**, Software Engineer with 6+ years of experience in distributed enterprise systems, cloud-native architecture, and full-stack development.
 
-**Ex-UPS, Ex-Citi Bank, Ex-Toyota.**
+**Ex-UPS, Ex-Citi Bank, Ex-Youro, Ex-Toyota.**
 
 ---
 ### 🛠 Technical Pillars
